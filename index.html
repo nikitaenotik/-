@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Де зараз МКС?</title>
+    <script src="app.js" defer></script>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; background-color: #f4f4f9; }
+        .container { background: white; padding: 20px; border-radius: 10px; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 5px; }
+        button:hover { background-color: #0056b3; }
+        #result { margin-top: 20px; font-size: 18px; line-height: 1.6; }
+        .coord { font-weight: bold; color: #e91e63; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🛰️ Де зараз МКС?</h1>
+        <p>Натисніть кнопку, щоб дізнатися координати станції</p>
+        <button id="btn">Отримати координати</button>
+        
+        <div id="result">
+            </div>
+    </div>
+<div id="crew-section" style="margin-top: 30px; border-top: 1px solid #ccc; padding-top: 20px;">
+    <h3>👨‍🚀 Екіпаж на борту:</h3>
+    <ul id="crew-list" style="list-style: none; padding: 0;">
+        </ul>
+</div>
+
+</body>
+</html>
